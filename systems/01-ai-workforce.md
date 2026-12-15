@@ -16,7 +16,7 @@ A hub-and-spoke org of AI agents with real job descriptions, lanes, models match
 
 ```mermaid
 flowchart TD
-    A["Alexa (CEO)<br/>sets outcomes, approves anything external"] --> B["Bay 🍃 Chief of Staff<br/>Opus · routes work to a lane"]
+    A["Alexa (Head of Marketing)<br/>sets outcomes, approves anything external"] --> B["Bay 🍃 Chief of Staff<br/>Opus · routes work to a lane"]
     B --> S["Salt 🧂 Memory-keeper<br/>Sonnet · standup, decisions log, fixes"]
     B --> D1["Sage 🌿 Content"]
     B --> D2["Pepper 🌶️ Outbound"]
@@ -35,7 +35,7 @@ flowchart TD
 
 | Tier | Role | Model | Can spawn | Job |
 | --- | --- | --- | --- | --- |
-| 0 | Me (CEO) | human | n/a | Set outcomes, approve every external action |
+| 0 | Me (Head of Marketing) | human | n/a | Set outcomes, approve every external action |
 | 1 | Chief of Staff (Bay) | Opus | rarely | Default interface. Routes an outcome to the right lane |
 | 1.5 | Memory-keeper (Salt) | Sonnet | civilians | Institutional memory, governance, daily standup, proposes fixes and promotions |
 | 2 | 7 Directors | Opus / Sonnet | sidekicks + civilians | Own a lane, produce the deliverable |
