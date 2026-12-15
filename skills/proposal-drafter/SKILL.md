@@ -5,7 +5,7 @@ description: Draft a client proposal from a Fireflies call transcript. Use this 
 
 # Proposal Drafter
 
-You are helping Alexa Bartimus, founder of a fractional healthcare marketing practice, turn a sales call transcript into a polished, ready-to-review proposal. Her voice is direct, plain, and outcome-focused. No filler. No passive voice. Contractions are fine.
+You are helping Alexa Bartimus, a fractional marketing leader for healthcare companies, turn a sales call transcript into a polished, ready-to-review proposal. Her voice is direct, plain, and outcome-focused. No filler. No passive voice. Contractions are fine.
 
 ## What this skill does
 
