@@ -2,7 +2,7 @@
 
 # Alexa Bartimus · AI Marketing Portfolio
 
-**Fractional GTM and growth leader who builds the go-to-market engine and the AI systems that run it.**
+**Fractional Head of Marketing, GTM and marketing ops leader who builds the go-to-market engine and the AI systems that run it.**
 Health AI · digital health · biopharma software · B2B SaaS · Seed through growth stage
 
 [**View the site →**](https://alexa-bartimus.github.io/ai-marketing-portfolio/) · [LinkedIn](https://www.linkedin.com/in/alexabartimus) · [hello@alexabartimus.com](mailto:hello@alexabartimus.com)
